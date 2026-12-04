@@ -82,7 +82,7 @@ unsurprising; reporting requirements are slow-changing.
 
 ---
 
-### 5. Operational Impact: **High**
+### 5. Operational Health: **High**
 
 **Evidence**:
 - Zero incidents attributable to reporting in the last two
@@ -103,7 +103,7 @@ unsurprising; reporting requirements are slow-changing.
 | Data Ownership | High |
 | Contract Stability | High |
 | Team Autonomy | High |
-| Operational Impact | High |
+| Operational Health | High |
 
 ---
 

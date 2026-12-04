@@ -162,11 +162,11 @@ factor in the extraction decision (the extracted service will
 need to maintain the synchronous call to Fraud, and the latency
 budget will need to account for the additional network hop).
 
-**Pre-extraction assessment (Q1 2026)**: The Operational Impact
-assessment was supported by observability data showing zero
-payments-attributable incidents in the last quarter, consistent
+**Pre-extraction assessment (Q1 2026)**: The Operational Health
+assessment was supported by observability data showing one
+incident affecting payments (a provider outage) in the last quarter, consistent
 p99 latency within SLO, and modest on-call volume. Without this
-data, the Operational Impact rating would have been based on
+data, the Operational Health rating would have been based on
 impression.
 
 ---
@@ -225,7 +225,7 @@ latency violations prompt contract-level discussions.
 compile-time checks miss. The test suite cannot catch
 reflection-based access to internals; the traces can.
 
-**Evaluate**: observability provides the Operational Impact
+**Evaluate**: observability provides the Operational Health
 signal and contributes evidence for Contract Stability (through
 error rates on contract calls). Without this data, evolution
 assessments would be much more speculative.

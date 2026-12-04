@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use the MODULE Framework decision model, please cite the whitepaper."
+title: "MODULE Framework"
+type: software
+authors:
+  - family-names: Matheolane
+    given-names: Omphile Kagiso
+repository-code: "https://github.com/omphile-matheolane/module-framework"
+preferred-citation:
+  type: report
+  title: "MODULE Framework: A Practical Model for Evolutionary Software Architecture"
+  authors:
+    - family-names: Matheolane
+      given-names: Omphile Kagiso
+  year: 2026
+  version: "1.0"
+  institution:
+    name: Zenodo
+  doi: "10.5281/zenodo.19676156"

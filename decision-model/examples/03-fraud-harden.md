@@ -87,7 +87,7 @@ has not been a practical issue for this module.
 
 ---
 
-### 5. Operational Impact: **High**
+### 5. Operational Health: **High**
 
 **Evidence**:
 - Zero incidents in the last two quarters
@@ -106,7 +106,7 @@ has not been a practical issue for this module.
 | Data Ownership | Medium |
 | Contract Stability | Medium |
 | Team Autonomy | High |
-| Operational Impact | High |
+| Operational Health | High |
 
 ---
 

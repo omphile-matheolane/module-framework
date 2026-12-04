@@ -39,11 +39,10 @@ well-defined public surface in code and still have an informal,
 undocumented, easily-violated contract in practice.
 
 Consider a payments module that exposes a single PaymentProcessor
-class. The Organise work is making sure PaymentProcessor is the only
-class visible from outside the module, that the rest of the package is
-package-private, that no consumer can reach around PaymentProcessor to
-touch an internal class, and that this constraint is verified by
-automated tests. The [Design work](../03-design/) is specifying what
+class. The Organise work is to make it the supported entry point and
+check that consumers do not depend on internal classes. Use language
+visibility for types within one package and architecture checks for
+boundaries between packages. The [Design work](../03-design/) is specifying what
 PaymentProcessor promises, how those promises evolve, and how
 consumers rely on them.
 
@@ -80,14 +79,17 @@ public classes. Everything behind that entry point is implementation
 detail.
 
 A practical pattern for Java modules is to place the public surface in
-a single package at the root of the module and keep all implementation
-packages one level below.
+a single package and implementation types in internal subpackages. Java
+package-private access applies only within the exact package, including
+when a parent package calls a child package. Internal types used across
+packages may need to be public; prohibit external dependencies with
+architecture checks or leave the internal packages unexported in JPMS.
 
 ```
 com.example.payments              (public: PaymentProcessor, domain events)
-com.example.payments.domain       (package-private)
-com.example.payments.persistence  (package-private)
-com.example.payments.integration  (package-private)
+com.example.payments.domain       (internal subpackage)
+com.example.payments.persistence  (internal subpackage)
+com.example.payments.integration  (internal subpackage)
 ```
 
 ### Hide internals structurally

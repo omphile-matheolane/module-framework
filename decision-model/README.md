@@ -38,10 +38,10 @@ requires interpretation of the specific context.
    policy in place, consumer-driven tests
 4. **Team Autonomy**: independent deployment, absence of cross-team
    coordination requirements for routine work
-5. **Operational Impact**: incident rate, latency contribution,
+5. **Operational Health**: incident rate, latency contribution,
    on-call burden
 
-Each signal is rated Low, Medium, or High. The full calibration is
+Rate each signal Low, Medium, or High. Record Unknown when there is insufficient evidence. The full calibration is
 in [`signals.md`](signals.md).
 
 ### The five outcomes
@@ -72,9 +72,9 @@ The recommended workflow for a single component:
    evidence for each signal rating.
 3. Reconcile differences through discussion of the evidence rather
    than through averaging or deferring to seniority.
-4. Interpret the signal pattern to identify the likely outcome.
-5. Confirm the outcome by considering whether a genuine driver exists
-   to support it.
+4. Identify a reason to act and compare the plausible outcomes.
+5. Check the conditions needed to proceed. Shared writes, unstable contracts,
+   or missing evidence can block extraction even when the driver is strong.
 6. Record the decision, the evidence, and the rationale in an ADR.
 7. Plan the implementation work and track it through to completion.
 
@@ -106,13 +106,13 @@ boundary problem in the code. Improving code isolation tends to
 improve team autonomy over time, and the reverse is also generally
 true.
 
-Operational Impact can override the other signals in either direction.
-A component that is structurally sound but operationally burdensome
-may be a candidate for consolidation. A component that is poorly
-isolated but operationally stable may be a candidate for
-modularisation rather than extraction. Operational Impact is the
-signal that surfaces components which look reasonable on paper but
-are proving unsustainable in practice.
+Operational Health records what the team observes today. Assess the
+business impact of failure and the cost of each option separately. A
+component with a healthy rating can still be expensive to run alone, and
+consolidation can increase the impact of failure. When evidence for a
+readiness gate is Unknown, defer a hard-to-reverse change and record the
+evidence needed, its owner, and a reassessment date. Stabilise is a positive
+decision to keep the current design, not a substitute for missing evidence.
 
 ---
 
@@ -120,8 +120,9 @@ are proving unsustainable in practice.
 
 The evolution decision model is a tool for structured thinking, not
 a universal rule. Strategic imperatives sometimes override technical
-signals. Regulatory requirements can force extraction regardless of
-Data Ownership scores. Cost pressures can force consolidation
+signals. Regulatory requirements can make separation mandatory. Record that as a
+constraint and plan how to close or mitigate the data ownership gap before
+moving the workload. Cost pressures can force consolidation
 regardless of how well-isolated a service is.
 
 In domains that are not yet well understood, the signals themselves

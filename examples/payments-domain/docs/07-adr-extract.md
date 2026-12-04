@@ -49,7 +49,7 @@ The assessment signals support extraction:
 - Contract Stability: High (no breaking changes in 14 months,
   all consumers covered by Pact or schema validation)
 - Team Autonomy: Medium (deployment-level constraint)
-- Operational Impact: High (healthy, one provider-caused
+- Operational Health: Medium (one provider-caused
   incident in the last quarter)
 
 The regulatory driver is sufficient on its own. The team

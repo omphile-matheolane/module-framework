@@ -79,7 +79,7 @@ has effectively regressed below what the monolith would offer.
 
 ---
 
-### 5. Operational Impact: **Low**
+### 5. Operational Health: **Low**
 
 **Evidence**:
 - Three incidents attributable to search in the last quarter (two
@@ -91,7 +91,10 @@ has effectively regressed below what the monolith would offer.
   how rarely the service is changed
 
 **Notes**: The cluster itself is a source of ongoing operational
-cost, and nobody is paying focused attention to it.
+cost, and nobody is paying focused attention to it. Before committing to
+consolidation, check whether a Search outage would affect other marketplace
+workflows and whether the Elasticsearch cluster is still needed. Treat any
+expected savings as an assumption until those checks are done.
 
 ---
 
@@ -103,7 +106,7 @@ cost, and nobody is paying focused attention to it.
 | Data Ownership | High |
 | Contract Stability | High |
 | Team Autonomy | Low |
-| Operational Impact | Low |
+| Operational Health | Low |
 
 ---
 
@@ -156,7 +159,7 @@ The whole point of extraction is to enable autonomous teams to
 move faster. Without a team dedicated to search, that autonomy
 produces no value. It is purely cost.
 
-Operational Impact is also Low (unhealthy). The service is
+Operational Health is also Low (unhealthy). The service is
 contributing to incidents and consuming on-call attention
 disproportionate to its business value.
 

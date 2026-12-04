@@ -227,7 +227,7 @@ either the map or the implementation has drifted.
 
 It feeds [Evaluate](../06-evaluate/) by providing the runtime signals
 that evolution decisions should be grounded in. The Data Ownership,
-Contract Stability, and Operational Impact signals all benefit from
+Contract Stability, and Operational Health signals all benefit from
 observability data.
 
 It validates the contracts defined in [Design](../03-design/) by

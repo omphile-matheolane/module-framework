@@ -207,58 +207,27 @@ per-release.
 
 ---
 
-## Signal 5: Operational Impact
+## Signal 5: Operational Health
 
-Operational Impact captures how the component contributes to
-incidents, latency, and general operational burden.
+Rate observed reliability and on-call burden. Use the last complete
+quarter, the team's documented severity thresholds, and the same
+attribution rule across components. The starting bands for significant
+incidents attributable to the component are **High: 0**, **Medium: 1–2**,
+and **Low: 3 or more**. Sustained service-level misses or disproportionate
+on-call load may lower the rating; record the evidence and reason. If
+coverage is insufficient, mark the rating **Unknown**. Document which
+incidents were excluded and why, including failures owned by a vendor.
 
-This signal can override the others in either direction. A component
-that is structurally sound but operationally burdensome may be a
-candidate for consolidation. A component that is poorly isolated but
-operationally stable may be a candidate for modularisation rather
-than extraction.
+Record these separately from the rating:
 
-Note that the rating conventions here are inverted relative to
-intuition: Low Operational Impact is the *problem* state (the
-component creates operational burden), and High Operational Impact
-is the *healthy* state. This mirrors how the other signals are
-rated: High is always the state that favours structural stability
-or evolution readiness, Low is always the state that indicates
-problems.
+- **Business impact of failure:** affected workflows, consumers and fallback
+  behaviour. A quiet service can still have a large blast radius.
+- **Cost of independent operation:** recurring cost and on-call obligations
+  likely to remain or disappear, and the one-time cost of changing the
+  deployment. Do not assume that moving code retires a data store or cluster.
 
-### Low
-
-Frequent source of incidents (more than one significant incident
-attributable to this component per quarter), latency contribution is
-a regular concern, or on-call burden from this component is
-disproportionate to its business value.
-
-Typical evidence: incident tracker shows the component appearing in
-multiple postmortems per quarter. Latency dashboards consistently
-flag the component as a bottleneck. On-call engineers report that
-the component accounts for an outsized share of paging volume.
-
-### Medium
-
-Occasional incidents (one or two per quarter), latency is acceptable
-but not exemplary, on-call burden is present but manageable.
-Component health is adequate but not strong.
-
-Typical evidence: the component appears in incident reports
-occasionally but not routinely. Latency is within targets most of
-the time but has occasional spikes. On-call engineers acknowledge
-the component exists but do not single it out as a problem area.
-
-### High
-
-Rare incidents (less than one per quarter), latency is within
-targets consistently, on-call burden is minimal. The component is
-operationally quiet.
-
-Typical evidence: the component has not featured in a postmortem in
-the last quarter. Latency metrics show consistent adherence to
-targets. The component is rarely mentioned in on-call discussions
-because it does not require attention.
+These observations can change the recommendation without changing the
+health rating. Keep the evidence for each visible in the decision record.
 
 ---
 

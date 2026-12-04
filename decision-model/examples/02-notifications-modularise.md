@@ -91,7 +91,7 @@ the component without clear decision authority.
 
 ---
 
-### 5. Operational Impact: **Medium**
+### 5. Operational Health: **Medium**
 
 **Evidence**:
 - Two incidents attributable to notifications in the last quarter
@@ -115,7 +115,7 @@ originated from the multi-team ownership pattern.
 | Data Ownership | Low |
 | Contract Stability | Low |
 | Team Autonomy | Low |
-| Operational Impact | Medium |
+| Operational Health | Medium |
 
 ---
 

@@ -82,15 +82,16 @@ than code coupling. Extraction would address this.
 
 ---
 
-### 5. Operational Impact: **High**
+### 5. Operational Health: **Medium**
 
 **Evidence**:
-- One incident attributable to payments in the last quarter (a
-  third-party provider outage, not a module issue)
+- One significant incident affected the module in the last complete
+  quarter. It was caused by a provider outage; it still counts because
+  the payments workflow was affected.
 - Latency within SLO consistently (p99 < 400ms)
 - On-call load from payments is modest relative to other modules
 
-**Notes**: The module is operationally quiet.
+**Notes**: The service usually meets its targets; the provider outage matters for the migration plan.
 
 ---
 
@@ -102,7 +103,7 @@ than code coupling. Extraction would address this.
 | Data Ownership | High |
 | Contract Stability | High |
 | Team Autonomy | Medium |
-| Operational Impact | High |
+| Operational Health | Medium |
 
 ---
 
@@ -139,9 +140,8 @@ ship more quickly with independent deployment.
 Code Isolation, Data Ownership, and Contract Stability are all
 High, which is the necessary precondition for extraction. Team
 Autonomy is Medium, which is part of what would improve through
-extraction rather than a blocker. Operational Impact is healthy,
-which means extraction will not inherit operational problems from
-the current state.
+extraction rather than a blocker. Operational Health is Medium. Make the provider failure mode visible
+and verify the fallback during the migration.
 
 Two drivers apply: the regulatory requirement from the new
 geography, and the deployment coupling that constrains team

@@ -37,7 +37,7 @@ the fact.
 
 - [ ] The public surface of the module is defined explicitly
   (which classes, interfaces, or endpoints consumers may use)
-- [ ] Internal packages are set up and marked as package-private
+- [ ] Public API and internal packages are distinct and the boundary has an architecture check
   or equivalent
 - [ ] The internal architecture style (layered, hexagonal,
   vertical slices, flat) is chosen deliberately and documented

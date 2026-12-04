@@ -104,7 +104,7 @@ extraction addresses.
 
 ---
 
-### 5. Operational Impact: **High**
+### 5. Operational Health: **Medium**
 
 **Evidence**:
 - One incident attributable to payments in the last quarter
@@ -114,7 +114,7 @@ extraction addresses.
 - On-call volume for payments is modest: two pages in the last
   quarter, both related to the Stripe outage above
 
-**Notes**: The module is operationally quiet.
+**Notes**: The service usually meets its targets, but the dependency outage counts towards the observed rating.
 
 ---
 
@@ -126,7 +126,7 @@ extraction addresses.
 | Data Ownership | High |
 | Contract Stability | High |
 | Team Autonomy | Medium |
-| Operational Impact | High |
+| Operational Health | Medium |
 
 ---
 
@@ -172,8 +172,7 @@ Ownership, Contract Stability) are all High, which is the
 necessary precondition. Team Autonomy is Medium, but the Medium
 rating reflects the current deployment-level constraint rather
 than a code-level issue, and extraction is precisely what would
-resolve it. Operational Impact is High (healthy), which means
-extraction is not inheriting operational problems.
+resolve it. Operational Health is Medium. Verify the provider failure mode during migration.
 
 Two drivers apply. The regulatory driver (Nigeria expansion) is
 a hard requirement with a fixed timeline. The team autonomy
