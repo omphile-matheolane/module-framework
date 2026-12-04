@@ -122,7 +122,14 @@ MODULE grew from repeated encounters with the same architectural
 problems in environments where getting them wrong has immediate,
 measurable consequences.
 
-https://doi.org/10.5281/zenodo.19676156
+## Cite the whitepaper
+
+Matheolane, O. K. (2026). *MODULE Framework: A Practical Model for
+Evolutionary Software Architecture* (Version 1.0) [Technical note].
+Zenodo. [https://doi.org/10.5281/zenodo.19676156](https://doi.org/10.5281/zenodo.19676156)
+
+To try the model in a review, start with the [worksheet](decision-model/scoring-worksheet.md)
+and the [illustrative Search consolidation decision](decision-model/examples/04-search-consolidate.md).
 
 ---
 

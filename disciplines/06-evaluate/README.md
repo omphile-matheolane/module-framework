@@ -61,10 +61,12 @@ five signals. Detailed calibration for each signal is in the
    changes and whether those changes tend to break consumers.
 4. **Team Autonomy** considers whether a single team can develop,
    test, and deploy the component independently.
-5. **Operational Impact** examines how the component contributes to
+5. **Operational Health** examines how the component contributes to
    incidents, latency, and general operational burden.
 
-Each signal is assessed as Low, Medium, or High. Those levels are
+Each signal is assessed as Low, Medium, or High, or left Unknown when
+evidence is insufficient. Add the business impact of failure and the cost
+of changing deployment as separate observations. Those levels are
 inputs to judgement rather than inputs to a formula, which preserves
 the discretion that architectural decisions genuinely require.
 
@@ -85,6 +87,11 @@ Each is documented in detail in [`decision-model/outcomes/`](../../decision-mode
    a component that is already a module but has not yet reached High
    across the key isolation signals.
 5. **Stabilise as-is**: maintain the current state.
+
+A driver explains why a change might help. A readiness gate establishes
+whether it is safe to proceed. If key evidence is missing, record what is
+needed, assign an owner and set a date. A short reassessment is still useful
+when the next change is deferred.
 
 The signals and outcomes are connected but not mechanical. The
 interpretation of a signal pattern requires judgement informed by
@@ -230,7 +237,7 @@ that contextualises new assessments.
 
 [Leverage](../05-leverage/) provides the observability data that
 grounds the signal assessment in what is actually happening at
-runtime. Operational Impact, in particular, can only be assessed with
+runtime. Operational Health, in particular, can only be assessed with
 observability data.
 
 Evaluate brings these inputs together into decisions about evolution

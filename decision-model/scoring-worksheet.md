@@ -28,8 +28,8 @@ independent service):
 
 ## Signal assessments
 
-For each signal, rate Low, Medium, or High and cite the evidence
-supporting that rating. Calibration anchors are in
+For each signal, rate Low, Medium, or High and cite the source and date
+of the evidence. Use Unknown if coverage is insufficient. Calibration anchors are in
 [`signals.md`](signals.md).
 
 ### 1. Code Isolation
@@ -86,14 +86,16 @@ supporting that rating. Calibration anchors are in
 
 ---
 
-### 5. Operational Impact
+### 5. Operational Health
 
 **Rating**:
 
 **Evidence**:
-- Incidents attributable to this component in the last quarter:
-- Latency contribution (meets / misses targets):
-- On-call burden relative to business value:
+- Significant attributable incidents in the last complete quarter (0 / 1–2 / 3+):
+- Severity definition, evidence window and any exclusions:
+- Service-level misses or on-call burden that would lower the rating:
+- Business impact if the component fails, including fallback behaviour:
+- Recurring costs that would stay or go and one-time migration cost:
 
 **Notes**:
 
@@ -107,7 +109,7 @@ supporting that rating. Calibration anchors are in
 | Data Ownership | |
 | Contract Stability | |
 | Team Autonomy | |
-| Operational Impact | |
+| Operational Health | |
 
 ---
 
@@ -136,9 +138,13 @@ that apply:
 harden, stabilise):
 
 **Reasoning**: why this outcome follows from the signal pattern
-combined with the drivers above. If Data Ownership is Low, explain
-why extraction is or is not being recommended despite that. If
-multiple outcomes seem plausible, explain what tipped the choice.
+combined with the drivers above. Record the evidence for each option.
+
+**Readiness gates**: for extraction, verify data ownership and contract
+stability. For consolidation, check expected failure isolation and which
+costs actually go away. Record the evidence, owner and revisit date for
+any gate not yet met. If a gate is unknown, defer the move; distinguish
+this from a deliberate decision to stabilise.
 
 ---
 

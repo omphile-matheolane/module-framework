@@ -19,7 +19,7 @@ reshaped to match someone's architectural preferences.
 Stabilisation is appropriate when all of the following hold:
 
 - The change rate is low
-- Operational impact is High (meaning the component is operationally
+- Operational Health is High (meaning the component is operationally
   healthy, not that it is causing problems)
 - No strong driver for evolution exists
 - Coordination pain is low

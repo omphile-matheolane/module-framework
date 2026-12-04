@@ -12,7 +12,7 @@ assume the reader has worked through the whitepaper at least once.
 
 | File | Description |
 |------|-------------|
-| `MODULE_WhitePaper_v1_0.pdf` | The whitepaper in PDF format|
+| [MODULE_WhitePaper_v1.0.pdf](MODULE_WhitePaper_v1.0.pdf) | The whitepaper in PDF format|
 
 ---
 
@@ -57,7 +57,10 @@ decision model, the adoption materials, and the worked example are all
 elaborations of what the whitepaper establishes. Where these other
 materials cover something the whitepaper does not, that is usually
 because the repository needs more operational detail than a whitepaper
-is the right format for. Where they appear to conflict with the
-whitepaper, the whitepaper wins, and the conflict is probably a bug.
+is the right format for. The archived [v1.0 paper](https://doi.org/10.5281/zenodo.19676156) remains
+available as published. The repository’s operational-health rubric, decision
+gates and Java visibility guidance include corrections for the next edition.
+For current practice, use the updated guides; cite the specific paper version
+when referring to a published passage.
 
 If you find such a conflict, please open an issue.

@@ -30,31 +30,31 @@ com.example.payments                    (public surface)
 │   ├── PaymentAuthorised.java
 │   ├── PaymentCaptured.java
 │   └── PaymentRefunded.java
-├── domain/                             (package-private)
+├── domain/                             (internal subpackage)
 │   ├── AuthorisationEngine.java
 │   ├── CaptureEngine.java
 │   ├── RefundEngine.java
 │   ├── ReconciliationEngine.java
 │   └── ...
-├── persistence/                        (package-private)
+├── persistence/                        (internal subpackage)
 │   ├── PaymentAuthorisationRepository.java
 │   ├── PaymentRecordRepository.java
 │   └── ...
-├── integration/                        (package-private)
+├── integration/                        (internal subpackage)
 │   ├── StripeAdapter.java
 │   ├── AdyenAdapter.java
 │   ├── PayGateAdapter.java
 │   └── ...
-└── config/                             (package-private)
+└── config/                             (internal subpackage)
     ├── PaymentsConfiguration.java
     └── PaymentsModuleConfig.java
 ```
 
-The public surface is `com.example.payments` itself. Everything
-below that package is package-private. Consumers interact with
-the module through `PaymentService`, the domain events, and the
-`PaymentRecord` read model. Nothing else is reachable from
-outside the module.
+The supported surface is the facade, the event contracts and the read
+model. Java treats every subpackage as a distinct package. Internal types
+that need to cross package boundaries may therefore be public. Use
+architecture checks to restrict which consumers can depend on those
+packages; with JPMS, export only the supported API packages.
 
 ---
 

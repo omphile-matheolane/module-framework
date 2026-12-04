@@ -84,7 +84,7 @@ For each new module:
   Interface-first design tends to produce cleaner boundaries than
   inferring contracts from implementations after the fact.
 - Set up package structure with the public surface at the root
-  and internals one level down, marked package-private or
+  and internals in subpackages, enforced by architecture checks or
   equivalent.
 - Add the module's architecture tests, including:
   - No external access to internals
